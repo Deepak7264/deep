@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "id": "dashboard",
+      "label": "Dashboard",
+      "to": "/",
+      "end": true,
+      "icon": "LayoutDashboard",
+      "children": [
+        { "label": "Overview", "to": "/", "end": true }
+      ]
+    },
+    {
+      "id": "patients",
+      "label": "Patients",
+      "to": "/patients",
+      "icon": "Users",
+      "children": [
+        { "label": "Directory", "to": "/patients", "end": true },
+        { "label": "Add patient", "to": "/patients/new" }
+      ]
+    },
+    {
+      "id": "appointments",
+      "label": "Appointments",
+      "to": "/appointments",
+      "icon": "CalendarDays",
+      "children": [
+        { "label": "Schedule", "to": "/appointments", "end": true },
+        { "label": "New appointment", "to": "/appointments/new" }
+      ]
+    },
+    {
+      "id": "billing",
+      "label": "Billing",
+      "to": "/billing",
+      "icon": "Receipt",
+      "children": [
+        { "label": "Invoices", "to": "/billing", "end": true },
+        { "label": "Preview total", "to": "/billing/preview" }
+      ]
+    },
+    {
+      "id": "reports",
+      "label": "Reports",
+      "to": "/reports",
+      "icon": "FileText",
+      "children": [
+        { "label": "Revenue", "to": "/reports", "end": true }
+      ]
+    }
+  ]
+}
